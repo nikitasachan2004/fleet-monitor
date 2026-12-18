@@ -1,0 +1,8 @@
+[project]
+name = "ops-platform-simulator"
+version = "0.1.0"
+authors = [{ name = "Nikita Sachan" }]
+requires-python = ">=3.12"
+dependencies = [
+    "httpx>=0.28.0",
+]
